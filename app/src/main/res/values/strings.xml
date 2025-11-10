@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TaskMate Aditya</string>
+    <string name="tagline">TaskMate Aplikasi pencatat tugas
+Kelola deadline dan belajar lebih tenang</string>
+    <string name="get_started">Get Started</string>
+    <string name="hello_fmt">Halo, %1$s!</string>
+    <string name="loc_fmt">%1$s, %2$s</string>
+    <string name="detecting_location">Mendeteksi lokasi…</string>
+</resources>
